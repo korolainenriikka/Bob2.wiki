@@ -8,6 +8,10 @@ Bob upgrade plan!
 6. security (apply cyber security base)
 7. react native app
 
-
-
-
+CI+CD!
+test front
+test back
+lint front & back
+-> to staging
+run end to end in staging
+-> to production
